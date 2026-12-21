@@ -22,8 +22,8 @@ defaults:
 env:
   go-version: "1.27.3"
   cache-version: 1
-  IMAGE: ghcr.io/cybozu-go/coil
-  CERTIFICATE_IDENTITY: https://github.com/cybozu-go/coil/.github/workflows/release.yaml@refs/heads/main
+  IMAGE: ghcr.io/hanapedia/coil
+  CERTIFICATE_IDENTITY: https://github.com/hanapedia/coil/.github/workflows/release.yaml@refs/heads/main
 jobs:
   check:
     name: Check whether to release
