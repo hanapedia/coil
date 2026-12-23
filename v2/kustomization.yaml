@@ -1,6 +1,6 @@
 images:
 - name: coil
-  newTag: 0.0.1
+  newTag: 0.0.2
   newName: ghcr.io/cybozu-go/coil
 
 resources:
