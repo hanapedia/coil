@@ -5,7 +5,7 @@ import (
 	"strings"
 )
 
-const version = "0.0.2"
+const version = "0.0.3"
 
 // Version returns the semantic versioning string of Coil.
 func Version() string {
