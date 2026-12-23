@@ -126,6 +126,7 @@ jobs:
       - name: Check the release tag
         # gh release create ignores --target when the tag already exists, so a tag pushed by hand must not
         # make the release point to another commit.
+        working-directory: .
         env:
           TAG_NAME: v${{ needs.check.outputs.version }}
         run: |
